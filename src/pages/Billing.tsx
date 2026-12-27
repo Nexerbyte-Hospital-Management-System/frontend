@@ -87,7 +87,7 @@ Status:     ${invoice.status.toUpperCase()}
 Patient:    ${invoice.patientName}
 Service:    ${invoice.service}
 
-TOTAL AMOUNT: ₹${invoice.amount.toFixed(2)}
+TOTAL AMOUNT:  ₦${invoice.amount.toFixed(2)}
 
 -------------------------
 Thank you for choosing MediCare Hospital.
@@ -255,10 +255,10 @@ Thank you for choosing MediCare Hospital.
                 marginBottom: '24px',
             }}>
                 {[
-                    { label: 'Total Revenue', value: `₹${totalRevenue.toFixed(0)}`, icon: IndianRupee, color: '#9333ea', trend: '+12.8%' },
-                    { label: 'Paid', value: `₹${totalPaidAmount.toFixed(0)}`, icon: CheckCircle, color: '#15803d', count: paidInvoices.length },
-                    { label: 'Pending', value: `₹${totalPendingAmount.toFixed(0)}`, icon: Clock, color: '#d97706', count: pendingInvoices.length },
-                    { label: 'Unpaid', value: `₹${totalUnpaidAmount.toFixed(0)}`, icon: AlertCircle, color: '#dc2626', count: unpaidInvoices.length },
+                    { label: 'Total Revenue', value: ` ₦${totalRevenue.toFixed(0)}`, icon: IndianRupee, color: '#9333ea', trend: '+12.8%' },
+                    { label: 'Paid', value: ` ₦${totalPaidAmount.toFixed(0)}`, icon: CheckCircle, color: '#15803d', count: paidInvoices.length },
+                    { label: 'Pending', value: ` ₦${totalPendingAmount.toFixed(0)}`, icon: Clock, color: '#d97706', count: pendingInvoices.length },
+                    { label: 'Unpaid', value: ` ₦${totalUnpaidAmount.toFixed(0)}`, icon: AlertCircle, color: '#dc2626', count: unpaidInvoices.length },
                 ].map((stat, index) => {
                     const Icon = stat.icon;
                     return (
@@ -417,7 +417,7 @@ Thank you for choosing MediCare Hospital.
 
                                 {/* Amount */}
                                 <span style={{ fontWeight: 700, color: colors.textPrimary, fontSize: '14px' }}>
-                                    ₹{invoice.amount.toFixed(2)}
+                                     ₦{invoice.amount.toFixed(2)}
                                 </span>
 
                                 {/* Status */}

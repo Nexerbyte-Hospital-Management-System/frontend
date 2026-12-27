@@ -27,11 +27,11 @@ const HospitalGuide = () => {
                     <div className="space-y-2 mt-4 pt-4 border-t">
                         <div className="flex justify-between">
                             <span className="text-gray-600">Reception Desk</span>
-                            <span className="font-medium">+1 (555) 123-4567</span>
+                            <span className="font-medium">+234 (555) 123-4567</span>
                         </div>
                         <div className="flex justify-between">
                             <span className="text-gray-600">Pharmacy</span>
-                            <span className="font-medium">+1 (555) 123-4568</span>
+                            <span className="font-medium">+234 (555) 123-4568</span>
                         </div>
                     </div>
                 </Card>
@@ -64,7 +64,7 @@ const HospitalGuide = () => {
                         <h3 className="font-bold text-lg mb-2">Location</h3>
                         <p className="text-gray-600 text-sm">
                             123 Health Avenue,<br />
-                            Wellness City, MC 90210
+                            Minna, Niger State. MC 90210
                         </p>
                     </div>
                 </Card>

@@ -50,7 +50,7 @@ const PaymentStatusChart = ({ data }: { data: { name: string; value: number; amo
                                     {item.name}
                                 </td>
                                 <td className="px-3 py-2 text-right">{item.value}</td>
-                                <td className="px-3 py-2 text-right font-semibold">${item.amount.toLocaleString()}</td>
+                                <td className="px-3 py-2 text-right font-semibold"> ₦{item.amount.toLocaleString()}</td>
                             </tr>
                         ))}
                     </tbody>
