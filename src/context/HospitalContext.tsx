@@ -89,18 +89,18 @@ export const useHospital = () => {
 
 // Mock Data
 const MOCK_PATIENTS: Patient[] = [
-    { id: '1', name: 'John Doe', age: 45, gender: 'Male', contact: '555-0101', history: 'Hypertension', lastVisit: '2023-10-15' },
-    { id: '2', name: 'Jane Smith', age: 32, gender: 'Female', contact: '555-0102', history: 'Asthma', lastVisit: '2023-11-20' },
-    { id: '3', name: 'Robert Johnson', age: 58, gender: 'Male', contact: '555-0103', history: 'Diabetes', lastVisit: '2023-12-05' },
-    { id: '4', name: 'Emily Davis', age: 28, gender: 'Female', contact: '555-0104', history: 'None', lastVisit: '2024-01-10' },
-    { id: '5', name: 'Michael Wilson', age: 35, gender: 'Male', contact: '555-0105', history: 'Back Pain', lastVisit: '2024-02-01' },
+    { id: '1', name: 'Bala Hameed', age: 45, gender: 'Male', contact: '555-0101', history: 'Hypertension', lastVisit: '2023-10-15' },
+    { id: '2', name: 'Chioma Okey', age: 32, gender: 'Female', contact: '555-0102', history: 'Asthma', lastVisit: '2023-11-20' },
+    { id: '3', name: 'Yinusa Ibrahim', age: 58, gender: 'Male', contact: '555-0103', history: 'Diabetes', lastVisit: '2023-12-05' },
+    { id: '4', name: 'Latifat Yahaya', age: 28, gender: 'Female', contact: '555-0104', history: 'None', lastVisit: '2024-01-10' },
+    { id: '5', name: 'Adekunle Akani', age: 35, gender: 'Male', contact: '555-0105', history: 'Back Pain', lastVisit: '2024-02-01' },
 ];
 
 const MOCK_DOCTORS: Doctor[] = [
-    { id: '1', name: 'Dr. Sarah Smith', specialization: 'Cardiology', contact: '555-0201', availability: 'Available' },
-    { id: '2', name: 'Dr. James Brown', specialization: 'Pediatrics', contact: '555-0202', availability: 'Busy' },
-    { id: '3', name: 'Dr. Emily White', specialization: 'Dermatology', contact: '555-0203', availability: 'Off-Duty' },
-    { id: '4', name: 'Dr. Michael Green', specialization: 'Neurology', contact: '555-0204', availability: 'Available' },
+    { id: '1', name: 'Dr. Aliyu Ahmad', specialization: 'Cardiology', contact: '555-0201', availability: 'Available' },
+    { id: '2', name: 'Dr. Amina Alhaji', specialization: 'Pediatrics', contact: '555-0202', availability: 'Busy' },
+    { id: '3', name: 'Dr. Ireti Ayomide', specialization: 'Dermatology', contact: '555-0203', availability: 'Off-Duty' },
+    { id: '4', name: 'Dr. Michael Oriakwu', specialization: 'Neurology', contact: '555-0204', availability: 'Available' },
 ];
 
 const MOCK_APPOINTMENTS: Appointment[] = [

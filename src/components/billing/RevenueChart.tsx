@@ -74,7 +74,7 @@ const RevenueChart = () => {
                             axisLine={false}
                             tickLine={false}
                             tick={{ fill: 'rgba(255,255,255,0.3)', fontSize: 10, fontWeight: 700 }}
-                            tickFormatter={(value) => `$${value}`}
+                            tickFormatter={(value) => `₦${value}`}
                         />
                         <Tooltip
                             contentStyle={{
@@ -86,7 +86,7 @@ const RevenueChart = () => {
                                 color: 'white'
                             }}
                             itemStyle={{ color: '#10b981', fontWeight: 800 }}
-                            formatter={(value: any) => [`$${value.toLocaleString()}`, 'NET REVENUE']}
+                            formatter={(value: any) => [`₦${value.toLocaleString()}`, 'NET REVENUE']}
                         />
                         <Area
                             type="monotone"

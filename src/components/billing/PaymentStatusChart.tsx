@@ -23,7 +23,7 @@ const PaymentStatusChart = ({ data }: { data: { name: string; value: number; amo
                         </Pie>
                         <Tooltip
                             formatter={(value: any, name: any, props: any) => [
-                                `${value} Invoices ($${props.payload.amount.toLocaleString()})`,
+                                `${value} Invoices (₦${props.payload.amount.toLocaleString()})`,
                                 name
                             ]}
                             contentStyle={{ borderRadius: '8px', border: 'none', boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)' }}

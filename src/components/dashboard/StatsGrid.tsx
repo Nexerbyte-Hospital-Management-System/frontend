@@ -29,7 +29,7 @@ const STATS = [
     {
         title: 'Revenue This Month',
         value: 5678900,
-        displayValue: '₹56,78,900',
+        displayValue: '₦56,78,900',
         icon: IndianRupee,
         trend: '+12.8%',
         trendLabel: 'this month',
@@ -60,7 +60,7 @@ const StatsGrid = () => {
     }, []);
 
     const formatNumber = (num: number, index: number): string =>
-        index === 2 ? '₹' + num.toLocaleString('en-IN') : num.toLocaleString();
+        index === 2 ? '₦' + num.toLocaleString('en-IN') : num.toLocaleString();
 
     const getCardStyle = (index: number, stat: typeof STATS[0]): React.CSSProperties => {
         const isHovered = hoveredCard === index;
